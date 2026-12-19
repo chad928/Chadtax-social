@@ -54,7 +54,7 @@ Restoring something to its original condition. Fixing a broken window, patching 
 Improvement → claim it over time
 Replacing the whole item, or making it better than it was. A new kitchen, a whole new fence, adding a deck. These are claimed over many years as depreciation or capital works.
 
-One catch: fixing damage that was already there when you bought the property is capital too, even if it looks like a repair.
+One catch: fixing damage that was there before it became a rental isn't deductible, even if it looks like a repair.
 
 Same tradie, very different tax result. Ask for detailed invoices so it's clear what work was done.
 
